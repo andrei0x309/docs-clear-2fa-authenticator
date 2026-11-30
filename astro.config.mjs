@@ -14,7 +14,7 @@ export default defineConfig({
     integrations: [starlight({
         title: 'Clear 2FA Authenticator',
         logo: {
-        src: './src/assets/head-icon.svg',
+        src: './src/assets/logo-head.svg',
         },
         editLink: {
         baseUrl: 'https://github.com/andrei0x309/docs-clear-2fa-authenticator/edit/main/docs/',
@@ -32,6 +32,7 @@ export default defineConfig({
                 label: 'Support',
                 items: [
                     { label: 'Changelog', slug: 'changelog' },
+                    { label: 'Related projects', slug: 'related-projects' },
                 ],
             },
         ],
