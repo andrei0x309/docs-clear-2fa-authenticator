@@ -13,6 +13,64 @@ export default defineConfig({
     site: 'https://clear-2fa-authenticator.flashsoft.eu',
     integrations: [starlight({
         title: 'Clear 2FA Authenticator',
+        head: [
+            {
+                tag: 'meta',
+                attrs: {
+                    property: 'og:image',
+                    content: 'https://clear-2fa-authenticator.flashsoft.eu/open-graph/open-graph-banner.webp',
+                },
+            },
+            {
+                tag: 'meta',
+                attrs: {
+                    property: 'og:image:secure_url',
+                    content: 'https://clear-2fa-authenticator.flashsoft.eu/open-graph/open-graph-banner.webp',
+                },
+            },
+            {
+                tag: 'meta',
+                attrs: {
+                    property: 'og:image:type',
+                    content: 'image/webp',
+                },
+            },
+            {
+                tag: 'meta',
+                attrs: {
+                    property: 'og:image:width',
+                    content: '1280',
+                },
+            },
+            {
+                tag: 'meta',
+                attrs: {
+                    property: 'og:image:height',
+                    content: '640',
+                },
+            },
+            {
+                tag: 'meta',
+                attrs: {
+                    property: 'og:image:alt',
+                    content: 'Clear 2FA Authenticator',
+                },
+            },
+            {
+                tag: 'meta',
+                attrs: {
+                    name: 'twitter:image',
+                    content: 'https://clear-2fa-authenticator.flashsoft.eu/open-graph/open-graph-banner.webp',
+                },
+            },
+            {
+                tag: 'meta',
+                attrs: {
+                    name: 'twitter:image:alt',
+                    content: 'Clear 2FA Authenticator',
+                },
+            },
+        ],
         logo: {
         src: './src/assets/logo-head.svg',
         },
